@@ -14,10 +14,10 @@ The fix is small — the Honcho SDK already accepts `defaultHeaders` and merges
 them into every request; the plugin just never passes them through. This fork
 adds an `endpoint.headers` config key (and `HONCHO_HEADERS`) and wires it up.
 
-That change is upstreamed as
-[plastic-labs/claude-honcho#126](https://github.com/plastic-labs/claude-honcho/pull/126)
-on branch `feat/endpoint-headers`. **When it merges, delete this fork and go
-back to the marketplace build.**
+The patch alone sits on branch `feat/endpoint-headers`, kept separate from the
+fork-only commits so it stays submittable. It has **not** been sent upstream —
+that is a decision for later. If it ever lands upstream, delete this fork and go
+back to the marketplace build.
 
 ## What differs from upstream
 
